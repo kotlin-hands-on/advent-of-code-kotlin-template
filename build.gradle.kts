@@ -10,6 +10,6 @@ sourceSets {
 
 tasks {
     wrapper {
-        gradleVersion = "9.2.1"
+        gradleVersion = "9.9.3"
     }
 }
