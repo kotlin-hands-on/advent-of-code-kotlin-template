@@ -161,4 +161,4 @@ If you are stuck with Kotlin-specific questions or anything related to this temp
 [file:cover]: .github/readme/cover.png
 [file:livestream]: .github/readme/livestream.png
 [file:utils]: src/Utils.kt
-[youtube-playlist]: https://www.youtube.com/playlist?list=PLlFc5cFwUnmwHaD3-qeoLHnho_PY2g9JX
+[youtube-playlist]: https://www.youtube.com/playlist?list=PLaREJ9wqJKLI
